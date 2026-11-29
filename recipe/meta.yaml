@@ -1,13 +1,13 @@
 {% set name = "searoute" %}
-{% set version = "1.6.0" %}
+{% set version = "1.6.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/searoute-{{ version }}.tar.gz
-  sha256: a2f9827b0aa0f1216f4696aa9cd9d358e9950cba496e8445dc2a3d5691862697
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/searoute-{{ version }}.tar.gz
+  sha256: 880a3653654eb4827c1263cccbeb18f5c6f82ebe19a2c84d6258621646fdc693
 
 build:
   noarch: python
